@@ -1,0 +1,162 @@
+/* Tablet Styles */
+@media screen and (max-width: 768px) {
+    .hero-content {
+        bottom: 40px;
+        left: 30px;
+        max-width: 400px;
+    }
+    
+    .hero-title {
+        font-size: 2.2rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.1rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .cta-button {
+        padding: 12px 28px;
+        font-size: 1rem;
+    }
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        padding: 0 20px;
+    }
+    
+    .feature-image-wrapper {
+        height: 280px;
+    }
+    
+    .feature-title {
+        font-size: 1.5rem;
+    }
+
+}
+
+/* Mobile Styles */
+@media screen and (max-width: 480px) {
+   
+    .hero-content {
+        bottom: 30px;
+        left: 20px;
+        max-width: 300px;
+    }
+    
+    .hero-title {
+        font-size: 1.8rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+        margin-bottom: 1.2rem;
+    }
+    
+    .cta-button {
+        padding: 10px 24px;
+        font-size: 0.9rem;
+    }
+    
+    .carousel-image {
+        filter: brightness(0.5); 
+    }
+    .features-grid-images {
+        padding: 4rem 0;
+    }
+    
+    .feature-image-wrapper {
+        height: 220px;
+    }
+    
+    .feature-title {
+        font-size: 1.3rem;
+    }
+    
+    .feature-subtitle {
+        font-size: 0.85rem;
+    }
+
+
+}
+
+/* Large Desktop Styles */
+@media screen and (min-width: 1200px) {
+    /*.hero-title {
+        font-size: 4rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.5rem;
+    }
+    
+    .section-title {
+        font-size: 3rem;
+    }*/
+}
+
+/* High DPI Displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+
+}
+
+/* Dark Mode Support
+@media (prefers-color-scheme: dark) {
+    :root {
+        --text-dark: #F5F5F5;
+        --text-light: #D3D3D3;
+        --bg-light: #2C1810;
+        --bg-white: #1a1a1a;
+    }
+    
+    .navbar {
+        background-color: rgba(44, 24, 16, 0.95);
+    }
+    
+    .nav-logo h2 {
+        color: var(--accent-color);
+    }
+    
+    .nav-link {
+        color: var(--text-dark);
+    }
+    
+    .feature-card,
+    .menu-item,
+    .contact-form {
+        background-color: #2C1810;
+        color: var(--text-dark);
+    }
+    
+    .footer {
+        background-color: #1a1a1a;
+    }
+} */
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .navbar,
+    .back-to-top,
+    .newsletter-form,
+    .social-links {
+        display: none;
+    }
+    
+    body {
+        font-size: 12pt;
+        line-height: 1.5;
+    }
+    
+    .container {
+        max-width: 100%;
+    }
+}
